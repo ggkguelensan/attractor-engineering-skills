@@ -1,20 +1,18 @@
 {
-  "name": "superpowers",
-  "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
-  "version": "6.1.1",
+  "name": "attractor-engineering-skills",
+  "description": "Portable skills for identifying a project's governing attractor and converging away from harmful local attractors",
+  "version": "0.1.0",
   "author": {
-    "name": "Jesse Vincent",
-    "email": "jesse@fsck.com"
+    "name": "ggkguelensan"
   },
-  "homepage": "https://github.com/obra/superpowers",
-  "repository": "https://github.com/obra/superpowers",
+  "homepage": "https://github.com/ggkguelensan/attractor-engineering-skills",
+  "repository": "https://github.com/ggkguelensan/attractor-engineering-skills",
   "license": "MIT",
   "keywords": [
     "skills",
-    "tdd",
-    "debugging",
-    "collaboration",
-    "best-practices",
-    "workflows"
+    "counterfactualization",
+    "code-review",
+    "systems-thinking",
+    "attractors"
   ]
 }

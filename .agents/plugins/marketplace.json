@@ -1,11 +1,11 @@
 {
-  "name": "superpowers-dev",
+  "name": "attractor-engineering-skills",
   "interface": {
-    "displayName": "Superpowers Dev"
+    "displayName": "Attractor Engineering Skills"
   },
   "plugins": [
     {
-      "name": "superpowers",
+      "name": "attractor-engineering-skills",
       "source": {
         "source": "url",
         "url": "./"

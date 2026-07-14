@@ -1,16 +1,15 @@
 {
-  "name": "superpowers",
-  "version": "6.1.1",
-  "description": "Superpowers skills and runtime bootstrap for coding agents",
+  "name": "attractor-engineering-skills",
+  "version": "0.1.0",
+  "description": "Portable skills for identifying a project's governing attractor and converging away from harmful local attractors",
   "type": "module",
   "main": ".opencode/plugins/superpowers.js",
   "keywords": [
-    "pi-package",
     "skills",
-    "tdd",
-    "debugging",
-    "collaboration",
-    "workflow"
+    "counterfactualization",
+    "code-review",
+    "systems-thinking",
+    "attractors"
   ],
   "pi": {
     "extensions": [

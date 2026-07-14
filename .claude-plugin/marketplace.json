@@ -1,19 +1,17 @@
 {
-  "name": "superpowers-dev",
-  "description": "Development marketplace for Superpowers core skills library",
+  "name": "attractor-engineering-skills",
+  "description": "A portable skill collection for finding a project's governing attractor and converging away from harmful local attractors",
   "owner": {
-    "name": "Jesse Vincent",
-    "email": "jesse@fsck.com"
+    "name": "ggkguelensan"
   },
   "plugins": [
     {
-      "name": "superpowers",
-      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
-      "version": "6.1.1",
+      "name": "attractor-engineering-skills",
+      "description": "Portable skills for identifying a project's governing attractor and converging away from harmful local attractors",
+      "version": "0.1.0",
       "source": "./",
       "author": {
-        "name": "Jesse Vincent",
-        "email": "jesse@fsck.com"
+        "name": "ggkguelensan"
       }
     }
   ]
